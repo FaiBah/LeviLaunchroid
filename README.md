@@ -4,7 +4,7 @@
 
 # LeviLauncher
 
-**A lightweight Android launcher for Minecraft: Bedrock Edition**
+**Lightweight Android launcher for Minecraft Bedrock Edition**
 
 [![Release](https://img.shields.io/github/v/release/FaiBah/LeviLaunchroid?style=flat-square&color=blue&label=Release)](https://github.com/FaiBah/LeviLaunchroid/releases)
 [![Original](https://img.shields.io/github/v/release/LiteLDev/LeviLaunchroid?style=flat-square&color=orange&label=Original)](https://github.com/LiteLDev/LeviLaunchroid/releases)
@@ -15,34 +15,30 @@
 
 ## 📦 Releases
 
-| | Build | Release |
-|:---:|:---|:---:|
-| 🚀 | **LeviLauncher** | 📥 [Download](https://github.com/FaiBah/LeviLaunchroid/releases/latest) |
-| 🧩 | **Original** | 📥 [Download](https://github.com/LiteLDev/LeviLaunchroid/releases/latest) |
+| | Build | Download |
+| :---: | :--- | :---: |
+| 🚀 | **LeviLauncher** | 📥 [Latest](https://github.com/FaiBah/LeviLaunchroid/releases/latest) |
+| 🧩 | **Original** | 📥 [Latest](https://github.com/LiteLDev/LeviLaunchroid/releases/latest) |
 
 ---
 
 ## 📱 Requirements
 
 | | Requirement |
-|:---:|:---|
+| :---: | :--- |
 | 🤖 | **Android 9.0+** |
-| 🎮 | **Minecraft: Bedrock Edition** |
+| 🎮 | **Minecraft Bedrock Edition** |
 
 ---
 
 ## 🙏 Credits
 
-> 🧩 **Original Project**  
-> Created by the **LeviMC Team**  
-> 🔗 [LiteLDev/LeviLaunchroid](https://github.com/LiteLDev/LeviLaunchroid)
+🧩 Based on **[LiteLDev/LeviLaunchroid](https://github.com/LiteLDev/LeviLaunchroid)** by the **LeviMC Team**
 
 ---
 
 <div align="center">
 
-**LeviLauncher**
-
-<sub>Minecraft: Bedrock Edition Launcher for Android</sub>
+<sub>LeviLauncher — Android Launcher for Minecraft Bedrock Edition</sub>
 
 </div>
